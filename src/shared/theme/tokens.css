@@ -1,0 +1,48 @@
+/* SajhaYatri design tokens as CSS variables. Import once in every app. */
+:root {
+  --sy-navy-900: #06122E;
+  --sy-navy-800: #0A1F4D;
+  --sy-navy-700: #122A5E;
+  --sy-crimson: #D0202E;
+  --sy-blue: #2F54C9;
+  --sy-silver: #C8D0DC;
+  --sy-gold: #C9A24B;
+  --sy-primary: #5B7CF5;
+  --sy-primary-text: #FFFFFF;
+  --sy-success: #3E9B6B;
+  --sy-warning: #E0A33A;
+  --sy-danger: #D0202E;
+  --sy-info: #2F54C9;
+  --sy-pickup: #3E9B6B;
+  --sy-drop: #D0202E;
+  --sy-you: #2F7BFF;
+  --sy-radius-sm: 8px;
+  --sy-radius-md: 12px;
+  --sy-radius-lg: 16px;
+  --sy-radius-xl: 24px;
+  --sy-touch: 48px;
+  --sy-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif;
+  --sy-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  /* dark (default) */
+  --sy-bg: #0B1020;
+  --sy-surface: #161B2E;
+  --sy-surface-alt: #1E2440;
+  --sy-border: #2A3152;
+  --sy-text: #F1F4FB;
+  --sy-text-muted: #98A2BF;
+}
+
+:root[data-theme='light'] {
+  --sy-bg: #F4F6FB;
+  --sy-surface: #FFFFFF;
+  --sy-surface-alt: #E9EDF7;
+  --sy-border: #D5DBEA;
+  --sy-text: #0B1530;
+  --sy-text-muted: #5A6685;
+}
+
+body {
+  background: var(--sy-bg);
+  color: var(--sy-text);
+  font-family: var(--sy-font);
+}

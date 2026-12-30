@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "./shared/theme/tokens.css";
+
+/* App-level mobile optimizations and font assignments */
+:root {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--sy-bg);
+  color: var(--sy-text);
+  font-family: var(--sy-font);
+  user-select: none;
+  touch-action: manipulation;
+  overflow-x: hidden;
+}
+
+.font-mono-num {
+  font-family: var(--sy-font-mono);
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pulsing radar effect for live GPS / Customer location */
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.animate-radar {
+  animation: radar-pulse 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+/* Leaflet dark/light map filter adjustments */
+.leaflet-dark-tiles .leaflet-tile {
+  filter: brightness(0.65) invert(1) contrast(3) hue-rotate(200deg) saturate(0.35);
+}
+
+.leaflet-container {
+  font-family: inherit;
+  background-color: var(--sy-bg) !important;
+}

@@ -1,0 +1,9 @@
+{
+  "name": "SajhaYatri Captain",
+  "description": "SajhaYatri Captain - Driver-only ride-hailing app for Kathmandu Valley, Nepal with real-time GPS navigation, live fare meter, commission wallet, and safety center.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
